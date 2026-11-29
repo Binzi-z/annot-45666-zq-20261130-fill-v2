@@ -1,0 +1,52 @@
+{
+  "title": "区域故障演练的网络断面保护证明",
+  "cases": [
+    {
+      "id": "reference",
+      "input": {
+        "edges": [
+          [
+            "p",
+            "x"
+          ],
+          [
+            "x",
+            "q"
+          ]
+        ],
+        "probePower": [
+          "A",
+          "A"
+        ],
+        "reported": [
+          "closed",
+          "closed"
+        ]
+      }
+    },
+    {
+      "id": "boundary",
+      "input": {
+        "edges": [
+          [
+            "p",
+            "x"
+          ],
+          [
+            "x",
+            "q"
+          ]
+        ],
+        "probePower": [
+          "A",
+          "B"
+        ],
+        "reported": [
+          "closed",
+          "closed"
+        ]
+      }
+    }
+  ],
+  "exercise": "观察器数量相同，共享电源会改变隔离证明"
+}
