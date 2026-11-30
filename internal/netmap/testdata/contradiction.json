@@ -1,0 +1,19 @@
+{
+  "title": "contradiction",
+  "segments": ["a", "b", "c"],
+  "powerGroups": ["P1", "P2"],
+  "edges": [
+    {"id": "e1", "from": "a", "to": "b", "powerGroup": "P2", "gates": ["tail", "head"]},
+    {"id": "e2", "from": "b", "to": "c", "powerGroup": "P2", "gates": ["tail"]}
+  ],
+  "observers": {
+    "ob1": {"powerGroup": "P1"},
+    "ob2": {"powerGroup": "P1"}
+  },
+  "reports": [
+    {"id": "r1", "observer": "ob1", "gate": {"edge": "e1", "side": "tail"}, "enabled": false},
+    {"id": "r2", "observer": "ob2", "gate": {"edge": "e1", "side": "tail"}, "enabled": true},
+    {"id": "r3", "observer": "ob1", "gate": {"edge": "e2", "side": "tail"}, "enabled": false}
+  ],
+  "forbiddenPairs": [["a", "c"]]
+}

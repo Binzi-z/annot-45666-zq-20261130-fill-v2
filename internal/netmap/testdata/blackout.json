@@ -1,0 +1,19 @@
+{
+  "title": "blackout-hides-reports",
+  "segments": ["a", "b", "c"],
+  "powerGroups": ["P1", "P3"],
+  "edges": [
+    {"id": "e1", "from": "a", "to": "b", "powerGroup": "P1", "gates": ["tail"]},
+    {"id": "e2", "from": "b", "to": "c", "powerGroup": "P3", "gates": ["tail"]},
+    {"id": "e3", "from": "a", "to": "b", "powerGroup": "P3", "gates": ["tail"]}
+  ],
+  "observers": {
+    "ob1": {"powerGroup": "P1"},
+    "ob2": {"powerGroup": "P1"}
+  },
+  "reports": [
+    {"id": "r1", "observer": "ob1", "gate": {"edge": "e1", "side": "tail"}, "enabled": false},
+    {"id": "r2", "observer": "ob2", "gate": {"edge": "e2", "side": "tail"}, "enabled": false}
+  ],
+  "forbiddenPairs": [["a", "c"]]
+}

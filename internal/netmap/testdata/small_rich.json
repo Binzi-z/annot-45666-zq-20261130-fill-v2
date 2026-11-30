@@ -1,0 +1,33 @@
+{
+  "title": "small-rich",
+  "segments": ["s0", "s1", "s2", "s3", "s4", "s5"],
+  "powerGroups": ["P1", "P2", "P3"],
+  "edges": [
+    {"id": "e1", "from": "s0", "to": "s1", "powerGroup": "P1", "gates": ["tail", "head"]},
+    {"id": "e2", "from": "s1", "to": "s2", "powerGroup": "P2", "gates": ["tail", "head"]},
+    {"id": "e3", "from": "s2", "to": "s3", "powerGroup": "P1", "gates": ["tail", "head"]},
+    {"id": "e4", "from": "s0", "to": "s4", "powerGroup": "P3", "gates": ["tail", "head"]},
+    {"id": "e5", "from": "s4", "to": "s3", "powerGroup": "P3", "gates": ["tail", "head"]},
+    {"id": "e6", "from": "s3", "to": "s1", "powerGroup": "P2", "gates": ["tail", "head"]},
+    {"id": "e7", "from": "s1", "to": "s5", "powerGroup": "P2", "gates": ["tail", "head"]},
+    {"id": "e8", "from": "s5", "to": "s3", "powerGroup": "P1", "gates": ["tail", "head"]}
+  ],
+  "observers": {
+    "ob1": {"powerGroup": "P1"},
+    "ob2": {"powerGroup": "P1"},
+    "ob3": {"powerGroup": "P2"},
+    "ob4": {"powerGroup": "P3"},
+    "ob5": {"powerGroup": ""}
+  },
+  "reports": [
+    {"id": "r1", "observer": "ob1", "gate": {"edge": "e1", "side": "tail"}, "enabled": false},
+    {"id": "r2", "observer": "ob2", "gate": {"edge": "e1", "side": "head"}, "enabled": false},
+    {"id": "r3", "observer": "ob3", "gate": {"edge": "e2", "side": "tail"}, "enabled": false},
+    {"id": "r4", "observer": "ob5", "gate": {"edge": "e2", "side": "head"}, "enabled": true},
+    {"id": "r5", "observer": "ob3", "gate": {"edge": "e6", "side": "tail"}, "enabled": false},
+    {"id": "r6", "observer": "ob4", "gate": {"edge": "e4", "side": "tail"}, "enabled": false},
+    {"id": "r7", "observer": "ob4", "gate": {"edge": "e4", "side": "head"}, "enabled": false},
+    {"id": "r8", "observer": "ob5", "gate": {"edge": "e5", "side": "tail"}, "enabled": false}
+  ],
+  "forbiddenPairs": [["s0", "s3"], ["s0", "s2"], ["s4", "s1"]]
+}
